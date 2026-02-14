@@ -1,0 +1,4 @@
+google-generativeai
+python-dotenv
+streamlit
+tavily-python ## With the help of this u can real time search the internet and get the informations.
